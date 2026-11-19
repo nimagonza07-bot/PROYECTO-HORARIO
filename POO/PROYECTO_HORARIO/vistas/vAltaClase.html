@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Alta Clase</title>
+    <link rel="stylesheet" href="estilos/estilo.css">
+</head>
+<body>
+    <div class="header-bar-centrado">
+        <h1 class="titulo-centrado">ALTA CLASE</h1>
+    </div>
+
+    <div class="contenedor-formulario">
+        <form action="index.php?controlador=cCursos&metodo=guardar" method="POST">
+            <div class="grupo-input">
+                <input type="text" name="nombre" placeholder="NOMBRE" required>
+            </div>
+            <input type="submit" name="guardarCurso" value="CREAR" class="btn-registrar">
+        </form>
+    </div>
+</body>
+</html>
