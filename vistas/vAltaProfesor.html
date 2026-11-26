@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Alta Profesor</title>
+    <link rel="stylesheet" href="estilos/estilo.css">
+</head>
+<body>
+    <div class="header-bar-centrado">
+        <h1 class="titulo-centrado">ALTA PROFESOR</h1>
+    </div>
+
+    <div class="contenedor-formulario">
+        <form action="index.php?controlador=cProfesores&metodo=guardar"method="POST">
+            <div class="grupo-input">
+                <input type="text" name="nombre" placeholder="NOMBRE" required>
+            </div>
+            <div class="grupo-input">
+                <input type="email" name="email" placeholder="EMAIL" required>
+            </div>
+            <input type="submit" name="guardarProfesor" value="REGISTRAR" class="btn-registrar btn-oscuro">
+        </form>
+    </div>
+</body>
+</html>
